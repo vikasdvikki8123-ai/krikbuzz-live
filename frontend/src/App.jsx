@@ -278,7 +278,7 @@ h('span', { className: 'text-lg text-slate-400 font-semibold' }, `(${scorecard?.
 ),
 h('div', { className: 'text-right' },
 h('p', { className: 'text-xs text-slate-400' }, 'Run Rate'),
-h('p', { className: 'text-2xl font-bold text-emerald-400' }, scorecard?.runRate || '0.00')
+h('p', { className: 'text-2xl font-bold text-emerald-400' }, `${scorecard?.runRate || '0.00'} • Proj: ${Math.round(parseFloat(scorecard?.runRate || 0) * 20)}`)
 )
 )
 ),
